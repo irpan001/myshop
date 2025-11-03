@@ -3,7 +3,7 @@ import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom"; // Import Link dari react-router-dom
 import SearchBar from "../../layouts/header/SearchBar"; // Pastikan path benar
 import CategoryDropdown from "../../layouts/header/CategoryDropdown"; // Pastikan path benar
-import AuthButtons from "../../layouts/header/AuthButtons"; // Pastikan path benar
+// import AuthButtons from "../../layouts/header/AuthButtons"; // Pastikan path benar
 import MobileMenu from "../../layouts/header/MobileMenu"; // Pastikan path benar
 import { type Category } from "../../types/product"; // Pastikan path benar
 import Logo from "../../assets/icon/logo.svg"; // Pastikan path ke logo.svg benar
@@ -41,7 +41,7 @@ const Header: React.FC = () => {
         <div className="flex items-center space-x-4">
           <Link to="/" className="flex items-center gap-2 text-gray-800 font-bold text-xl hover:text-blue-500 transition-colors duration-300">
             <img src={Logo} alt="Commerce Logo" className="h-7 w-auto" /> {/* Sesuaikan ukuran logo */}
-            <span className="hidden sm:block">Commerce</span> {/* Sembunyikan "Commerce" di layar sangat kecil */}
+            <span className="hidden sm:block">My Shop</span> {/* Sembunyikan "Commerce" di layar sangat kecil */}
           </Link>
           {/* CategoryDropdown hanya tampil di desktop (md ke atas) */}
           <div className="hidden md:block">
@@ -63,9 +63,9 @@ const Header: React.FC = () => {
           </Link>
 
           {/* AuthButtons hanya tampil di desktop (md ke atas) */}
-          <div className="hidden md:flex space-x-4">
+          {/* <div className="hidden md:flex space-x-4">
             <AuthButtons />
-          </div>
+          </div> */}
 
           {/* Burger menu untuk mobile - tampil di mobile, sembunyi di desktop */}
           <button onClick={toggleMobileMenu} className="md:hidden text-gray-800 text-2xl" aria-label="Toggle navigation">
