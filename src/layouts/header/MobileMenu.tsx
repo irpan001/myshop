@@ -3,7 +3,7 @@ import React from "react";
 import { NavLink, Link } from "react-router-dom"; // Tambahkan Link
 import SearchBar from "./SearchBar";
 import { type Category } from "../../types/product"; // Import Category
-import AuthButtons from "./AuthButtons"; // Import AuthButtons
+// import AuthButtons from "./AuthButtons"; // Import AuthButtons
 
 interface MobileMenuProps {
   isOpen: boolean;
@@ -67,10 +67,10 @@ const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onClose, categories }) 
         </li>
 
         {/* Auth Buttons di Mobile Menu */}
-        <li className="flex flex-col space-y-2 mt-4">
-          {/* Menggunakan useNavigate di AuthButtons atau membungkusnya */}
-          <AuthButtons />
-        </li>
+        {/* <li className="flex flex-col space-y-2 mt-4"> */}
+        {/* Menggunakan useNavigate di AuthButtons atau membungkusnya */}
+        {/* <AuthButtons />
+        </li> */}
       </ul>
     </nav>
   );
